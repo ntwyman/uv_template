@@ -1,0 +1,30 @@
+{
+  "name": "agent_play",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "UNAME": "${localEnv:USER}"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Anthropic.claude-code",
+        "astral-sh.uv",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "charliermarsh.ruff",
+        "github.vscode-github-actions",
+        "donjayamanne.githistory",
+        "eamodio.gitlens"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/workspace/.venv/bin/python"
+      }
+    }
+  },
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "postCreateCommand": "uv sync",
+  "remoteUser": "${localEnv:USER}"
+}
