@@ -57,6 +57,9 @@ cover/
 # pyenv
 .python-version
 
+# uv
+.uv_cache/
+
 # Ruff
 .ruff_cache/
 

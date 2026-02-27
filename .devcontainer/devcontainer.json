@@ -23,6 +23,9 @@
       }
     }
   },
+  "containerEnv": {
+    "UV_CACHE_DIR": "/workspace/.uv_cache/"
+  },
   "workspaceFolder": "/workspace",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
   "postCreateCommand": "uv sync",
